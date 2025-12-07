@@ -1,0 +1,20 @@
+.campus{
+    margin: 80px auto;
+    width: 90%;
+    display: block;
+    /* text-align: centre; */
+    align-items: center;
+    justify-content: center;
+}
+.gallery{
+    display:inline-flex;
+    flex-wrap: wrap;
+    align-items: centre;
+    justify-content: space-between;
+    margin: 40px;
+
+}
+.gallery img{
+    width:23%;
+    border-radius:10px ;
+}
